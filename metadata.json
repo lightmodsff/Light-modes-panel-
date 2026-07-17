@@ -1,0 +1,6 @@
+{
+  "name": "LIGHT MODS PANEL",
+  "description": "Premium E-commerce Web Panel for gaming keys and digital files.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
